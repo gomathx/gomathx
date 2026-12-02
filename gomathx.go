@@ -63,3 +63,23 @@ func Min(a, b int) int {
 
 	return b
 }
+
+// Cube returns the cube of an integer.
+func Cube(n int) int {
+	return n * n * n
+}
+
+// IsEven reports whether an integer is even.
+func IsEven(n int) bool {
+	return n%2 == 0
+}
+
+// IsOdd reports whether an integer is odd.
+func IsOdd(n int) bool {
+	return n%2 != 0
+}
+
+// Average returns the average of two numbers.
+func Average(a, b float64) float64 {
+	return a/2 + b/2
+}

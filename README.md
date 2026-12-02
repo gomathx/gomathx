@@ -14,6 +14,10 @@ library for the Go programming language.
 - Prime number detection
 - Minimum and maximum values
 - No external dependencies
+- Cube calculation
+- Even number detection
+- Odd number detection
+- Average calculation
 
 ## Installation
 

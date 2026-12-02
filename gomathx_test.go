@@ -65,3 +65,27 @@ func TestMin(t *testing.T) {
 		t.Error("Min failed")
 	}
 }
+
+func TestCube(t *testing.T) {
+	if Cube(5) != 125 {
+		t.Error("Cube failed")
+	}
+}
+
+func TestIsEven(t *testing.T) {
+	if !IsEven(10) || IsEven(7) {
+		t.Error("IsEven failed")
+	}
+}
+
+func TestIsOdd(t *testing.T) {
+	if !IsOdd(7) || IsOdd(10) {
+		t.Error("IsOdd failed")
+	}
+}
+
+func TestAverage(t *testing.T) {
+	if Average(10, 20) != 15 {
+		t.Error("Average failed")
+	}
+}
